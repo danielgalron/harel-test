@@ -1,0 +1,30 @@
+{
+  "case_id": "PA-2025-847291",
+  "patient": {
+    "name": "Margaret A. Johnson",
+    "date_of_birth": "1952-03-15",
+    "mrn": "847291"
+  },
+  "request": {
+    "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
+    "cpt_codes": [
+      "31629",
+      "31632",
+      "77012"
+    ],
+    "requested_date": "2025-12-10"
+  },
+  "clinical_summary": {
+    "finding": "Suspicious right upper lobe pulmonary nodule",
+    "nodule_size": "18 x 15 mm",
+    "lung_rads": "4B",
+    "suv_max": 4.2,
+    "fev1_percent": 62,
+    "dlco_percent": 58,
+    "coagulation_status": "Normal"
+  },
+  "recommendation": {
+    "status": "APPROVE",
+    "reason": "The imaging and pulmonology notes document a suspicious 18 mm part-solid right upper lobe nodule (Lung-RADS 4B, SUVmax 4.2) with a clinician recommendation for tissue sampling, a rationale for the robotic bronchoscopic approach, and no documented contraindication. The only discrepancy is how the nodule was first discovered, which does not affect medical necessity, so approval is supported."
+  }
+}

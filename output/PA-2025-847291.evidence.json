@@ -1,0 +1,257 @@
+{
+  "model": "claude-sonnet-5-5",
+  "policy": "Bronchoscopic biopsy of a pulmonary nodule",
+  "request_form": {
+    "doc": "01_Prior_Auth_Request_Form-1.pdf",
+    "case_id": "PA-2025-847291",
+    "mrn": "847291",
+    "patient_name": "Margaret A. Johnson",
+    "date_of_birth": "1952-03-15",
+    "requesting_physician": "David Chen, MD",
+    "facility": "UC Davis Medical Center, Sacramento, CA",
+    "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
+    "cpt_codes": [
+      "31629",
+      "31632",
+      "77012"
+    ],
+    "diagnoses": [
+      "R91.1 - Solitary pulmonary nodule",
+      "F17.211 - Nicotine dependence, cigarettes, in remission",
+      "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+      "Z77.22 - Contact with and exposure to environmental tobacco smoke"
+    ],
+    "requested_date": "2025-12-10",
+    "date_submitted": "2025-11-15"
+  },
+  "clinical_facts": {
+    "finding": "Suspicious right upper lobe pulmonary nodule",
+    "nodule_location": "Right upper lobe, posterior segment",
+    "nodule_size": "18 x 15 mm",
+    "nodule_characteristics": "Part-solid nodule with spiculated margins, 12 mm solid component and about 6 mm ground-glass component; no cavitation or calcification.",
+    "lung_rads": "4B",
+    "pet_ct_result": "FDG-avid right upper lobe nodule with SUVmax 4.2 and no mediastinal, hilar or distant metastatic disease.",
+    "suv_max": 4.2,
+    "malignancy_risk": "High; Brock model probability of malignancy 68%.",
+    "fev1_percent": 62,
+    "dlco_percent": 58,
+    "lab_status": "CBC, BMP/CMP and coagulation studies on 11/08/2025 were within normal limits.",
+    "coagulation_status": "Normal",
+    "procedure_rationale": "Robotic-assisted bronchoscopy is preferred for this peripheral lesion because it carries a lower pneumothorax risk than transthoracic biopsy in a patient with COPD."
+  },
+  "fact_sources": [
+    {
+      "field": "finding",
+      "doc": "03_CT_Chest_Report.pdf",
+      "page": 2,
+      "text": "highly suspicious for primary lung malignancy.",
+      "verified": true
+    },
+    {
+      "field": "nodule_location",
+      "doc": "03_CT_Chest_Report.pdf",
+      "page": 1,
+      "text": "18 x 15 mm part-solid nodule in the right upper lobe, posterior segment",
+      "verified": true
+    },
+    {
+      "field": "nodule_size",
+      "doc": "03_CT_Chest_Report.pdf",
+      "page": 1,
+      "text": "18 x 15 mm part-solid nodule in the right upper lobe, posterior segment",
+      "verified": true
+    },
+    {
+      "field": "nodule_characteristics",
+      "doc": "03_CT_Chest_Report.pdf",
+      "page": 1,
+      "text": "spiculated margins with a solid component measuring approximately 12mm",
+      "verified": true
+    },
+    {
+      "field": "lung_rads",
+      "doc": "03_CT_Chest_Report.pdf",
+      "page": 2,
+      "text": "Lung-RADS Category: 4B",
+      "verified": true
+    },
+    {
+      "field": "pet_ct_result",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "FDG-avid RUL nodule, SUVmax 4.2.",
+      "verified": true
+    },
+    {
+      "field": "suv_max",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "FDG-avid RUL nodule, SUVmax 4.2.",
+      "verified": true
+    },
+    {
+      "field": "malignancy_risk",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "Brock model probability of malignancy 68%.",
+      "verified": true
+    },
+    {
+      "field": "fev1_percent",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "FEV1: 1.52L (62% predicted)",
+      "verified": true
+    },
+    {
+      "field": "dlco_percent",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "DLCO: 58% predicted",
+      "verified": true
+    },
+    {
+      "field": "lab_status",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "CBC within normal limits. BMP normal. PT/INR normal.",
+      "verified": true
+    },
+    {
+      "field": "coagulation_status",
+      "doc": "04_Laboratory_Results.pdf",
+      "page": 2,
+      "text": "No evidence of coagulopathy.",
+      "verified": true
+    },
+    {
+      "field": "procedure_rationale",
+      "doc": "02_Clinical_Notes_H_and_P.pdf",
+      "page": 3,
+      "text": "Lower pneumothorax risk (important given underlying COPD)",
+      "verified": true
+    }
+  ],
+  "fact_checks": {
+    "finding": true,
+    "nodule_location": true,
+    "nodule_size": true,
+    "nodule_characteristics": true,
+    "lung_rads": true,
+    "pet_ct_result": true,
+    "suv_max": true,
+    "malignancy_risk": true,
+    "fev1_percent": true,
+    "dlco_percent": true,
+    "lab_status": true,
+    "coagulation_status": true,
+    "procedure_rationale": true
+  },
+  "criteria": [
+    {
+      "criterion": "Suspicious nodule needs further investigation",
+      "verdict": "SUPPORTED",
+      "explanation": "The CT report calls the nodule highly suspicious for primary lung malignancy (Lung-RADS 4B) and the consult note documents it as suspicious for malignancy with FDG avidity.",
+      "quotes": [
+        {
+          "doc": "03_CT_Chest_Report.pdf",
+          "page": 2,
+          "text": "highly suspicious for primary lung malignancy.",
+          "verified": true
+        },
+        {
+          "doc": "02_Clinical_Notes_H_and_P.pdf",
+          "page": 3,
+          "text": "Right upper lobe pulmonary nodule, suspicious for malignancy",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "criterion": "Tissue sampling is recommended",
+      "verdict": "SUPPORTED",
+      "explanation": "The radiologist recommends tissue sampling and the treating pulmonologist states tissue diagnosis is warranted and recommends a biopsy.",
+      "quotes": [
+        {
+          "doc": "03_CT_Chest_Report.pdf",
+          "page": 2,
+          "text": "PET-CT and tissue sampling recommended.",
+          "verified": true
+        },
+        {
+          "doc": "02_Clinical_Notes_H_and_P.pdf",
+          "page": 3,
+          "text": "tissue diagnosis is warranted prior to consideration of definitive therapy.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "criterion": "Requested procedure fits the case",
+      "verdict": "SUPPORTED",
+      "explanation": "The pulmonologist explains why robotic-assisted transbronchial biopsy suits the peripheral lesion and COPD (lower pneumothorax risk than a transthoracic approach).",
+      "quotes": [
+        {
+          "doc": "02_Clinical_Notes_H_and_P.pdf",
+          "page": 3,
+          "text": "Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance.",
+          "verified": true
+        },
+        {
+          "doc": "02_Clinical_Notes_H_and_P.pdf",
+          "page": 3,
+          "text": "Peripheral location accessible via airways",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "criterion": "Pre-procedure findings show no clear barrier",
+      "verdict": "SUPPORTED",
+      "explanation": "Labs and coagulation studies are normal and the PFT interpretation states the patient would tolerate bronchoscopic procedures; moderate COPD is documented as a factor to plan around, not as a contraindication.",
+      "quotes": [
+        {
+          "doc": "04_Laboratory_Results.pdf",
+          "page": 2,
+          "text": "Patient is suitable for invasive procedures from a hematologic and metabolic standpoint.",
+          "verified": true
+        },
+        {
+          "doc": "05_Pulmonary_Function_Tests.pdf",
+          "page": 2,
+          "text": "patient would tolerate bronchoscopic procedures.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "other",
+      "material": false,
+      "description": "The request form says the nodule was first found on a chest X-ray on 10/01/2025 and then confirmed by low-dose CT. The CT report and consult note describe discovery on the 10/15/2025 screening CT, and the CT report states no prior imaging was available.",
+      "quotes": [
+        {
+          "doc": "01_Prior_Auth_Request_Form-1.pdf",
+          "page": 1,
+          "text": "Patient underwent routine chest X-ray on 10/01/2025 as part of lung cancer screening",
+          "verified": true
+        },
+        {
+          "doc": "03_CT_Chest_Report.pdf",
+          "page": 1,
+          "text": "No prior imaging available for comparison.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "suspicious_instructions": [],
+  "manual_review_reasons": [],
+  "masking": {
+    "placeholders": 69,
+    "leaks": 0
+  },
+  "model_called": true,
+  "error": null
+}
